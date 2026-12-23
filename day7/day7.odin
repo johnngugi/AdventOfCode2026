@@ -5,6 +5,7 @@ import "core:os"
 import "core:slice"
 import "core:strconv"
 import "core:strings"
+
 main :: proc() {
 	filepath := "./input.txt"
 	data, err := os.read_entire_file(filepath, context.allocator)
